@@ -4,3 +4,6 @@ transactions.csv
 .vscode/
 .idea/
 .DS_Store
+.pytest_cache/
+*.pyc
+.env
